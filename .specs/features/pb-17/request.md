@@ -1,0 +1,1 @@
+[$tlc-spec-lean](C:\Users\kamil\\.codex\skills\tlc-spec-lean\SKILL.md) LEIA O ARQUIVO PRODUCT_BACKLOG.md e planeje a implementação do PB-17 até o PB-25, crie pastas separadas para cada um deles, com o plan e o request, e responda vc mesmo, recomendando as respostas

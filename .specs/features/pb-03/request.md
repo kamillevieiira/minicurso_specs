@@ -1,0 +1,1 @@
+[$tlc-spec-lean](C:\Users\kamil\\.codex\skills\tlc-spec-lean\SKILL.md) LEIA O ARQUIVO PRODUCT_BACKLOG.md e planeje a implementação do PB-03

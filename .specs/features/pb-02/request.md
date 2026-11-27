@@ -1,0 +1,1 @@
+LEIA O ARQUIVO PRODUCT_BACKLOG.md e planeje a implementação do PB-02 agora, e quero que recomende tambe´m
